@@ -1,0 +1,6 @@
+id=s8keymap
+name=S8 Book Cover Keymap
+version=0.1.0
+versionCode=1
+author=tiny-craft
+description=Dual-role Caps and Tab for the Samsung Book Cover Keyboard Slim; no ADB at runtime.

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "rules": [
+    { "from": "KEY_ESC", "type": "key", "to": "KEY_CAPSLOCK" },
+    { "from": "KEY_TAB", "type": "tap_hold", "tap": "KEY_TAB", "hold": "KEY_LEFTALT" },
+    { "from": "KEY_CAPSLOCK", "type": "tap_hold", "tap": "KEY_ESC", "hold": "KEY_LEFTCTRL" }
+  ]
+}
